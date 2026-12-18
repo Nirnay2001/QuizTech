@@ -1,0 +1,36 @@
+{
+  "name": "quiztech",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:server": "node server/index.js",
+    "dev:client": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "start": "node server/index.js",
+    "build": "vite build",
+    "verify:questions": "node scripts/verify-questions.js",
+    "check:gemini": "node scripts/check-gemini.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.3",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^5.4.14"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.71.1"
+  }
+}
